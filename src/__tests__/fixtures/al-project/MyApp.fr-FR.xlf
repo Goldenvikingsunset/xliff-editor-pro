@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en-US" target-language="fr-FR" datatype="plaintext" original="MyApp.g.xlf">
+    <body>
+      <trans-unit id="unit1" translate="yes" xml:space="preserve">
+        <source>Customer Name</source>
+        <target state="translated">Nom du client</target>
+        <note from="Developer" annotates="general" priority="2">Table Customer - FieldCaption - Name</note>
+      </trans-unit>
+      <trans-unit id="unit2" translate="yes" xml:space="preserve">
+        <source>Customer Address</source>
+        <target state="translated">Adresse du client</target>
+        <note from="Developer" annotates="general" priority="2">Table Customer - FieldCaption - Address</note>
+      </trans-unit>
+      <trans-unit id="unit3" translate="yes" xml:space="preserve">
+        <source>Invoice Number</source>
+        <target state="translated">Num&#233;ro de facture</target>
+        <note from="Developer" annotates="general" priority="2">Table Invoice - FieldCaption - No</note>
+      </trans-unit>
+      <trans-unit id="unit4" translate="yes" xml:space="preserve">
+        <source>Invoice Date</source>
+        <target state="translated">Date de facture</target>
+        <note from="Developer" annotates="general" priority="2">Table Invoice - FieldCaption - Date</note>
+      </trans-unit>
+      <trans-unit id="unit5" translate="yes" xml:space="preserve">
+        <source>Total Amount</source>
+        <target state="translated">Montant total</target>
+        <note from="Developer" annotates="general" priority="2">Table Invoice - FieldCaption - Total</note>
+      </trans-unit>
+      <trans-unit id="unit6" translate="yes" xml:space="preserve">
+        <source>Tax Rate</source>
+        <target state="new"/>
+        <note from="Developer" annotates="general" priority="2">Table Invoice - FieldCaption - TaxRate</note>
+      </trans-unit>
+      <trans-unit id="unit7" translate="yes" xml:space="preserve">
+        <source>Payment Due</source>
+        <target state="new"/>
+        <note from="Developer" annotates="general" priority="2">Table Invoice - FieldCaption - DueDate</note>
+      </trans-unit>
+      <trans-unit id="unit8" translate="yes" xml:space="preserve">
+        <source>Description</source>
+        <target state="new"/>
+        <note from="Developer" annotates="general" priority="2">Table Invoice - FieldCaption - Description</note>
+      </trans-unit>
+      <trans-unit id="unit9" translate="yes" xml:space="preserve">
+        <source>Reference</source>
+        <target state="new"/>
+        <note from="Developer" annotates="general" priority="2">Table Invoice - FieldCaption - Reference</note>
+      </trans-unit>
+      <trans-unit id="unit10" translate="yes" xml:space="preserve">
+        <source>Comments</source>
+        <target state="new"/>
+        <note from="Developer" annotates="general" priority="2">Table Invoice - FieldCaption - Comments</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

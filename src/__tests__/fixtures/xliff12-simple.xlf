@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en-US" target-language="de-DE" datatype="plaintext" original="MyApp">
+    <body>
+      <trans-unit id="greeting">
+        <source>Hello, %1!</source>
+        <target state="translated">Hallo, %1!</target>
+        <note from="developer">User greeting. %1 = username.</note>
+      </trans-unit>
+      <trans-unit id="farewell">
+        <source>Goodbye</source>
+        <target state="new"/>
+      </trans-unit>
+      <trans-unit id="title">
+        <source>Welcome to the application</source>
+        <target state="translated">Willkommen in der Anwendung</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,304 @@
+{
+  "name": "xliff-editor-pro",
+  "displayName": "XLIFF Editor Pro",
+  "description": "Visual XLIFF editor for .xlf and .xliff localisation files. Edit translations in a grid, auto-translate with DeepL/Google, manage Business Central AL language files. The Poedit replacement for VS Code.",
+  "version": "1.0.0",
+  "publisher": "GingerTurtle",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GingerTurtle/xliff-editor-pro"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Formatters",
+    "Linters",
+    "Visualization",
+    "Other"
+  ],
+  "keywords": [
+    "xliff",
+    "xlf",
+    "localisation",
+    "localization",
+    "translation",
+    "i18n",
+    "l10n",
+    "business central",
+    "dynamics 365",
+    "al",
+    "angular",
+    "resx",
+    "poedit",
+    "translate",
+    "deepl",
+    "google translate",
+    "xliff editor",
+    "translation editor",
+    "translation memory",
+    "gettext",
+    "po file",
+    "locale",
+    "language",
+    "internationalisation",
+    "internationalization",
+    "nav",
+    "bc al",
+    "xliff 1.2",
+    "xliff 2.0"
+  ],
+  "galleryBanner": {
+    "color": "#1e1e2e",
+    "theme": "dark"
+  },
+  "icon": "media/icon.png",
+  "main": "./dist/extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "alTranslationManager",
+          "title": "AL Translation Manager",
+          "icon": "media/icons/al-manager.svg"
+        }
+      ]
+    },
+    "views": {
+      "alTranslationManager": [
+        {
+          "id": "xliffEditorPro.alManagerTree",
+          "name": "Projects",
+          "type": "tree"
+        },
+        {
+          "id": "xliffEditorPro.alManagerDashboard",
+          "name": "Dashboard",
+          "type": "webview"
+        }
+      ]
+    },
+    "customEditors": [
+      {
+        "viewType": "xliffEditorPro.editor",
+        "displayName": "XLIFF Editor Pro",
+        "selector": [
+          {
+            "filenamePattern": "*.xlf"
+          },
+          {
+            "filenamePattern": "*.xliff"
+          }
+        ],
+        "priority": "default"
+      }
+    ],
+    "commands": [
+      {
+        "command": "xliffEditorPro.enterLicenceKey",
+        "title": "XLIFF Editor Pro: Enter Licence Key"
+      },
+      {
+        "command": "xliffEditorPro.translateMissing",
+        "title": "XLIFF Editor Pro: Translate Missing (Pro)"
+      },
+      {
+        "command": "xliffEditorPro.exportExcel",
+        "title": "XLIFF Editor Pro: Export to Excel (Pro)"
+      },
+      {
+        "command": "xliffEditorPro.importExcel",
+        "title": "XLIFF Editor Pro: Import from Excel (Pro)"
+      },
+      {
+        "command": "xliffEditorPro.jumpToNextMissing",
+        "title": "XLIFF Editor Pro: Jump to Next Missing"
+      },
+      {
+        "command": "xliffEditorPro.showMultiCulture",
+        "title": "XLIFF Editor Pro: Show Multi-Culture View (Pro)"
+      },
+      {
+        "command": "xliffEditorPro.syncFromGXlf",
+        "title": "AL Translation Manager: Sync from .g.xlf"
+      },
+      {
+        "command": "xliffEditorPro.addLanguage",
+        "title": "AL Translation Manager: Add Language"
+      },
+      {
+        "command": "xliffEditorPro.translateLanguage",
+        "title": "AL Translation Manager: Translate Missing (Pro)"
+      },
+      {
+        "command": "xliffEditorPro.translateAllLanguages",
+        "title": "AL Translation Manager: Translate All Missing (Pro)"
+      },
+      {
+        "command": "xliffEditorPro.exportAllToExcel",
+        "title": "AL Translation Manager: Export All to Excel (Pro)"
+      },
+      {
+        "command": "xliffEditorPro.removeOrphans",
+        "title": "AL Translation Manager: Remove Orphans (Pro)"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "when": "resourceExtname == .xlf || resourceExtname == .xliff",
+          "command": "xliffEditorPro.translateMissing",
+          "group": "xliffEditorPro"
+        },
+        {
+          "when": "resourceExtname == .xlf || resourceExtname == .xliff",
+          "command": "xliffEditorPro.exportExcel",
+          "group": "xliffEditorPro"
+        },
+        {
+          "when": "resourceExtname == .xlf || resourceExtname == .xliff",
+          "command": "xliffEditorPro.importExcel",
+          "group": "xliffEditorPro"
+        },
+        {
+          "when": "resourceExtname == .xlf || resourceExtname == .xliff",
+          "command": "xliffEditorPro.showMultiCulture",
+          "group": "xliffEditorPro"
+        }
+      ],
+      "view/item/context": [
+        {
+          "when": "view == xliffEditorPro.alManagerTree && viewItem == alLanguage",
+          "command": "xliffEditorPro.translateLanguage",
+          "group": "alLanguage@1"
+        },
+        {
+          "when": "view == xliffEditorPro.alManagerTree && viewItem == alLanguage",
+          "command": "xliffEditorPro.removeOrphans",
+          "group": "alLanguage@2"
+        },
+        {
+          "when": "view == xliffEditorPro.alManagerTree && viewItem == alProject",
+          "command": "xliffEditorPro.syncFromGXlf",
+          "group": "alProject@1"
+        },
+        {
+          "when": "view == xliffEditorPro.alManagerTree && viewItem == alProject",
+          "command": "xliffEditorPro.addLanguage",
+          "group": "alProject@2"
+        },
+        {
+          "when": "view == xliffEditorPro.alManagerTree && viewItem == alProject",
+          "command": "xliffEditorPro.exportAllToExcel",
+          "group": "alProject@3"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "XLIFF Editor Pro",
+      "properties": {
+        "xliffEditorPro.translationProvider": {
+          "type": "string",
+          "enum": [
+            "deepl",
+            "google"
+          ],
+          "default": "deepl",
+          "description": "Translation API provider for auto-translate. (Pro)"
+        },
+        "xliffEditorPro.deeplApiKey": {
+          "type": "string",
+          "default": "",
+          "description": "Your DeepL API key. (Pro)"
+        },
+        "xliffEditorPro.googleApiKey": {
+          "type": "string",
+          "default": "",
+          "description": "Your Google Translate API key. (Pro)"
+        },
+        "xliffEditorPro.defaultTargetState": {
+          "type": "string",
+          "enum": [
+            "translated",
+            "needs-review-translation"
+          ],
+          "default": "translated",
+          "description": "State applied to auto-translated strings."
+        },
+        "xliffEditorPro.preserveWhitespace": {
+          "type": "boolean",
+          "default": true,
+          "description": "Preserve leading/trailing whitespace in source and target text."
+        }
+      }
+    },
+    "walkthroughs": [
+      {
+        "id": "xliffEditorPro.welcome",
+        "title": "Get Started with XLIFF Editor Pro",
+        "description": "Edit .xlf files visually, translate missing strings, and manage all languages in one place.",
+        "steps": [
+          {
+            "id": "openFile",
+            "title": "Open an XLIFF file",
+            "description": "Open any .xlf or .xliff file — XLIFF Editor Pro activates automatically.",
+            "media": {
+              "markdown": "media/walkthrough/step1.md"
+            }
+          },
+          {
+            "id": "editGrid",
+            "title": "Edit translations in the grid",
+            "description": "Click any cell to edit inline. Tab to move between fields. State badges show translation status at a glance.",
+            "media": {
+              "markdown": "media/walkthrough/step2.md"
+            }
+          },
+          {
+            "id": "upgradePro",
+            "title": "Unlock Pro features",
+            "description": "Run **XLIFF Editor Pro: Enter Licence Key** to unlock DeepL auto-translate, Excel round-trip, and multi-culture view.",
+            "media": {
+              "markdown": "media/walkthrough/step3.md"
+            }
+          },
+          {
+            "id": "alManager",
+            "title": "Manage Business Central AL translations",
+            "description": "Open the **AL Translation Manager** in the Activity Bar to sync language files from your `.g.xlf`, track completion per locale, and auto-translate missing strings.",
+            "media": {
+              "markdown": "media/walkthrough/step4.md"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "node esbuild.mjs",
+    "watch": "node esbuild.mjs --watch",
+    "package": "node esbuild.mjs --prod && npx vsce package",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "^0.8.10",
+    "keytar": "^7.9.0",
+    "sax": "^1.6.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.0.0",
+    "@types/sax": "^1.2.7",
+    "@types/vscode": "^1.85.0",
+    "@types/xlsx": "^0.0.35",
+    "@vscode/vsce": "^2.24.0",
+    "esbuild": "^0.20.0",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.1.0",
+    "typescript": "^5.3.0"
+  }
+}

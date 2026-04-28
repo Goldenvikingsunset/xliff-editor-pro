@@ -1,0 +1,7 @@
+{
+    "workbench.editorAssociations": {
+        "*.copilotmd": "vscode.markdown.preview.editor",
+        "{git}:/**/*.{resx}": "default"
+    },
+    "workbench.editorLargeFileConfirmation": 200
+}

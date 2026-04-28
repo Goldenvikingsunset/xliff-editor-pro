@@ -1,0 +1,19 @@
+.claude/
+src/
+node_modules/
+.vscode/
+**/*.test.ts
+tsconfig.json
+tsconfig.test.json
+esbuild.mjs
+SPRINT_LOG.md
+CLAUDE.md
+.mcp.json
+jest.config.js
+package-lock.json
+coverage/
+.gitignore
+.env*
+
+# Source maps (production build omits them; stale dev maps excluded here too)
+dist/*.map

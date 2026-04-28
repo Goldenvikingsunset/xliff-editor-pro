@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.vsix
+.env.local
+CLAUDE.local.md
+.claude/settings.local.json
+# .mcp.json is safe to commit — API key is via env var, not hardcoded
+# Never commit large real BC translation files (MS copyright, can be 70MB+)
+Base Application*.xlf
+Base%20Application*.xlf

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-US" trgLang="de-DE">
+  <file id="f1" original="MyApp">
+    <unit id="greeting">
+      <notes>
+        <note category="developer">User greeting.</note>
+      </notes>
+      <segment>
+        <source>Hello</source>
+        <target>Hallo</target>
+      </segment>
+    </unit>
+    <unit id="farewell">
+      <segment>
+        <source>Goodbye</source>
+        <target/>
+      </segment>
+    </unit>
+    <unit id="title">
+      <segment>
+        <source>Welcome to the application</source>
+        <target>Willkommen in der Anwendung</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en-US" target-language="de-DE" datatype="plaintext" original="MyBCApp.g.xlf">
+    <body>
+      <trans-unit id="Table 18 - FieldCaption - Name" translate="yes" xml:space="preserve">
+        <source>Name</source>
+        <note from="Developer" annotates="general" priority="2">Table 18 - FieldCaption - Name</note>
+      </trans-unit>
+      <trans-unit id="Table 18 - FieldCaption - Address" translate="yes" xml:space="preserve">
+        <source>Address</source>
+        <note from="Developer" annotates="general" priority="2">Table 18 - FieldCaption - Address</note>
+      </trans-unit>
+      <trans-unit id="Page 22 - Action - Caption - New" translate="yes" xml:space="preserve">
+        <source>New</source>
+        <note from="Developer" annotates="general" priority="2">Page 22 - Action - Caption - New</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
